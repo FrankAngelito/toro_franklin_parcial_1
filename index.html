@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Fibonacci Simple</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Generador Fibonacci</h1>
+
+    <div class="input-box">
+        <label for="cantidad">Cantidad (1-50):</label>
+        <input type="number" id="cantidad" min="1" max="50">
+
+        <button id="generar-fibo">Generar</button>
+        <button id="limpiar" class="danger">Limpiar</button>
+
+        <p id="error" class="error"></p>
+    </div>
+
+    <div id="game" class="grid"></div>
+
+    <div id="stats" class="stats hidden">
+        <h2>Estadísticas</h2>
+        <p>Total: <span id="stTotal"></span></p>
+        <p>Pares: <span id="stPares"></span></p>
+        <p>Impares: <span id="stImpares"></span></p>
+        <p>Suma total: <span id="stSuma"></span></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
